@@ -1,5 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Navbar from "./components/Navbar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -22,7 +23,13 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <Navbar></Navbar>
+        <main className="h-screen place-content-center place-items-center text-center">
+          {children}
+        </main>
+        <footer className="text-center bg-slate-600">
+          Awesome Next JS project
+        </footer>
       </body>
     </html>
   );
