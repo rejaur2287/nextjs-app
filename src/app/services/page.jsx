@@ -34,22 +34,25 @@ export default function ServicesPage() {
 
   return (
     <div>
-      <p className="font-bold text-3xl">ServicesPage</p>
-      {services.map((service) => {
-        return (
-          <div key={service.id} className="space-y-4">
-            <Link href={`/services/${service.id}`}>
-              <Image
-                className="mb-4"
-                src={service.image}
-                alt="Service image"
-                width="300"
-                height="200"
-              />
-            </Link>
-          </div>
-        );
-      })}
+      <p className="font-bold text-3xl my-4">ServicesPage</p>
+      <div className="flex gap-4">
+        {services.map((service) => {
+          return (
+            <div key={service.id} className="space-y-4">
+              <Link href={`/services/${service.id}`}>
+                <Image
+                  loading="eager"
+                  className="mb-4"
+                  src={service.image}
+                  alt="Service image"
+                  width="300"
+                  height="200"
+                />
+              </Link>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 }

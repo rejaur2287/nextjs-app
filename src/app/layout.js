@@ -24,9 +24,7 @@ export default function RootLayout({ children }) {
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <Navbar></Navbar>
-        <main className="h-screen place-content-center place-items-center text-center">
-          {children}
-        </main>
+        <main className="min-h-161 ">{children}</main>
         <footer className="text-center bg-slate-600">
           Awesome Next JS project
         </footer>

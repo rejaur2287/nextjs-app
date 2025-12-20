@@ -39,6 +39,7 @@ export default async function ServiceDetailsPage({ params }) {
       <p>ID: {id}</p>
       <p>{singleService.name}</p>
       <Image
+        loading="eager"
         src={singleService.image}
         alt="Service Image"
         width={300}
