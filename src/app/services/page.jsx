@@ -34,8 +34,8 @@ export default function ServicesPage() {
 
   return (
     <div>
-      <p className="font-bold text-3xl my-4">ServicesPage</p>
-      <div className="flex gap-4">
+      <p className="font-bold text-3xl my-4 text-center">ServicesPage</p>
+      <div className="flex gap-4 justify-center items-center">
         {services.map((service) => {
           return (
             <div key={service.id} className="space-y-4">

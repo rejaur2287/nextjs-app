@@ -5,7 +5,7 @@ import React from "react";
 
 export default function Navbar() {
   const pathname = usePathname();
-  console.log(pathname, pathname.includes("dashboard"));
+  // console.log(pathname, pathname.includes("dashboard"));
   if (!pathname.includes("dashboard")) {
     return (
       <div>

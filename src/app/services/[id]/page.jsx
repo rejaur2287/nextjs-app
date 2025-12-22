@@ -1,3 +1,4 @@
+import NotFoundPage404 from "@/app/not-found";
 import Image from "next/image";
 import React from "react";
 
@@ -32,19 +33,26 @@ export default async function ServiceDetailsPage({ params }) {
   ];
   const { id } = await params;
   const singleService = services.find((service) => service.id == id);
-
-  return (
-    <div>
-      <h1>ServiceDetailsPage</h1>
-      <p>ID: {id}</p>
-      <p>{singleService.name}</p>
-      <Image
-        loading="eager"
-        src={singleService.image}
-        alt="Service Image"
-        width={300}
-        height={200}
-      />
-    </div>
-  );
+  if (singleService) {
+    return (
+      <div className="flex justify-center items-center flex-col my-4">
+        <div>
+          <h1>ServiceDetailsPage</h1>
+        </div>
+        <div>
+          <p>ID: {id}</p>
+          <p>{singleService.name}</p>
+          <Image
+            loading="eager"
+            src={singleService.image}
+            alt="Service Image"
+            width={300}
+            height={200}
+          />
+        </div>
+      </div>
+    );
+  } else {
+    return <NotFoundPage404></NotFoundPage404>;
+  }
 }
