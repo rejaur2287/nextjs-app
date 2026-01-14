@@ -14,6 +14,8 @@ export default function Navbar() {
             <Link href="/">Home</Link>
             <Link href="/services">Services</Link>
             <Link href="/about">About</Link>
+            <Link href="/posts">Posts</Link>
+            <Link href="/meals">Meals</Link>
           </ul>
         </nav>
       </div>
